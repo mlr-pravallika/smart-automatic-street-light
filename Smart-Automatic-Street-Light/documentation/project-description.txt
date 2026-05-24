@@ -1,0 +1,1 @@
+This project implements an automatic street light system using Arduino UNO and LDR sensor. The LED automatically responds to surrounding light intensity, demonstrating automation and embedded systems concepts.

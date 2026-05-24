@@ -1,0 +1,6 @@
+Future Enhancements:
+- Add IoT monitoring using ESP32
+- Add motion sensor for smart activation
+- Add OLED display for live sensor values
+- Integrate solar power support
+- Develop mobile app control

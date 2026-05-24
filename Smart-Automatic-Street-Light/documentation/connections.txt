@@ -1,0 +1,7 @@
+LED Connections:
+Pin 13 → 220Ω Resistor → LED → GND
+
+LDR Module Connections:
+VCC → 5V
+GND → GND
+AO → A0
