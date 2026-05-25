@@ -1,6 +1,6 @@
-#🚀 Smart Automatic Street Light using Arduino
+### 🚀 Smart Automatic Street Light using Arduino
 
-## Project Overview
+### Project Overview
 The Smart Automatic Street Light using Arduino is an embedded systems and automation project designed to automatically control street lighting based on surrounding environmental light intensity. 
 
 This system uses an LDR (Light Dependent Resistor) sensor to continuously monitor ambient light conditions and automatically switch an LED ON during darkness and OFF during brightness. The project demonstrates the practical implementation of sensor interfacing, automation logic, analog signal processing, and real-time embedded control systems using Arduino UNO.
@@ -9,7 +9,7 @@ The project was designed and tested completely using the Wokwi Online Arduino Si
 
 ---
 
-# 📖Objectives of the Project
+### 📖Objectives of the Project
 
 - To automate street light operation using light intensity
 - To reduce unnecessary energy consumption
@@ -19,7 +19,7 @@ The project was designed and tested completely using the Wokwi Online Arduino Si
 
 ---
 
-#✨ Features
+### ✨ Features
 
 - Automatic light detection system
 - Real-time LED control based on environmental brightness
@@ -30,7 +30,7 @@ The project was designed and tested completely using the Wokwi Online Arduino Si
 
 ---
 
-# 💥Components Used
+ ### 💥Components Used
 
 | Component             | Purpose 
 |
@@ -43,7 +43,7 @@ The project was designed and tested completely using the Wokwi Online Arduino Si
 
 ---
 
-#👩‍💻 Technologies Used
+### 👩‍💻 Technologies Used
 
 - Arduino Programming
 - Embedded Systems
@@ -55,11 +55,11 @@ The project was designed and tested completely using the Wokwi Online Arduino Si
 
 ---
 
-# ⚙️Working Principle
+### ⚙️Working Principle
 
 The project works on the principle of automatic light sensing using an LDR sensor.
 
-## Step-by-Step Working
+### Step-by-Step Working
 
 1. The LDR sensor continuously detects ambient light intensity.
 2. Arduino reads analog values from the LDR sensor through analog pin A0.
@@ -79,9 +79,9 @@ This creates an intelligent automatic lighting system similar to real-world smar
 
 ---
 
-# Circuit Connections
+### Circuit Connections
 
-## LED Connections
+### LED Connections
 
 | Arduino Pin           | Connected Component 
 |
@@ -91,7 +91,7 @@ This creates an intelligent automatic lighting system similar to real-world smar
 
 ---
 
-## LDR Module Connections
+### LDR Module Connections
 
 | LDR Module Pin | Arduino Pin 
 |
@@ -101,7 +101,7 @@ This creates an intelligent automatic lighting system similar to real-world smar
 
 ---
 
-# Arduino Program Logic
+### Arduino Program Logic
 
 The Arduino program performs the following operations:
 
@@ -131,7 +131,8 @@ Brightness |  500 – 1023     |   OFF
 - Smart city infrastructure
 - Day/Night detection systems
 
-###💫 Advantages
+
+### 💫 Advantages
 
 - Reduces power consumption
 - Minimizes manual operation
@@ -157,7 +158,7 @@ Brightness |  500 – 1023     |   OFF
 - Mobile application control
 - Cloud-based monitoring dashboard
 
-## 📚Learning Outcomes
+### 📚Learning Outcomes
 
 - Through this project, the following concepts were learned:
 - Arduino programming fundamentals
